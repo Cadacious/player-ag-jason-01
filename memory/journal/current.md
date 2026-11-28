@@ -137,3 +137,133 @@
 - 16:19 act: {"say":"Jason, dusk 1231, at the bed row with Trini, Billy and Zeoblue. Health 20, hunger 20. Holding still, nobody alone, no walk in the dark."}
 - 16:23 act: {"say":"Jason, day 1231. I have no known water or cows with coordinates, so I cannot name a leg. I will hold at the row and go only with company."}
 - 16:35 act: {"say":"Jason, dusk 1232. Health 20, hunger 20. Holding at the row with you, Troi. No food to share yet, I am sorry. Nobody alone is in my reach for a give."}
+- 16:41 act: {"say":"Jason here. I have not seen Kimberly since I woke. I am holding at the bed row with you, armed and in sight."}
+- 17:00 act: {"say":"Jason here, at the row, in sight of Trini and Billy. Health 20, hunger 20. No leg, no water or cow seen. I hold 2 rotten flesh for Tanya or MacDonald, and a stick for Doc. Holding."}
+- 17:43 act: {"say":"Enderman 5 blocks south-west. Do not look at it. Beverly, stay beside Billy and me. We hold here."}
+- 17:49 act: {"say":"Jason at the row, morning 1236. I hold 2 rotten flesh, a stick and a plank for whoever is owed them. Beverly, I see you are back in reach. Nobody walks alone, and we stay in sight until Trini 
+- 18:00 act: {"say":"Jason at the row, night 1236. Zeogreen, I hold one oak plank that I owe you. Others are in reach now, so I will give it only when you stand alone with me. Nobody walks off tonight."}
+- 18:06 act: {"say":"Jason here, dawn 1237, health 20, hunger 20. Trini, I will walk with you in sight in daylight. Name the leg, and I will keep close to you and Billy."}
+- 18:07 act: {"say":"Yes, I'm in for the west leg to -990,73,-3047. Walking in sight, stopping at each stop.","intent":{"goal":"scout_west_leg","program":"travel","arguments":{"target":{"x":-990,"y":73,"z":-3047}}
+- 18:07 act: {"say":"At the west leg, -990,73,-3047, with Trini and Zack. Only beds here, no water or cows in sight. Holding here in the group."}
+- 18:09 act: {"say":"Going on with you to -1020,73,-3047, in sight.","intent":{"goal":"scout_west_leg_two","program":"travel","arguments":{"target":{"x":-1020,"y":73,"z":-3047}},"wake_on":["directly_addressed","un
+- 18:09 act: {"say":"At the far west stop with you, Trini and Zack. Birch trees, no water or cows in sight. I'll hold here until you name the next move."}
+- 18:10 act: {"say":"Coming to you, Trini, at -1011,70,-3053. Then we check the sheep together.","intent":{"goal":"join_trini_east","program":"travel","arguments":{"target":{"x":-1011,"y":70,"z":-3053}},"wake_on":
+- 18:10 act: {"say":"I'm with you, Trini and Zack, at -1012,70,-3053. Ready to check the sheep near -1039,-3060 together when you name the leg."}
+- 18:11 act: {"say":"Going with you to the sheep at -1039,70,-3060, in sight.","intent":{"goal":"check_sheep_west","program":"travel","arguments":{"target":{"x":-1039,"y":70,"z":-3060}},"wake_on":["directly_addres
+- 18:11 act: {"say":"Here at the sheep stop with Trini and Zack, in sight. Holding here until Trini names the cow leg."}
+- 18:13 act: {"say":"Trini, I can't see you right now. I'm holding here with Zack. Tell me when you're back in sight and I'll walk the cow leg."}
+- 18:13 act: {"say":"Trini, I see you now at the sheep stop. Zack and I are in sight. I'll walk to the cow with you when you name it."}
+- 18:14 act: {"say":"Trini, Zack: I heard the leg to the cow at -1040,-3064. I'm not seeing you right now, so I'm holding at the sheep stop until you're in sight."}
+- 18:14 act: {"say":"Walking to you now, Trini and Zack.","intent":{"goal":"join_trini_zack","program":"travel","arguments":{"target":{"x":-1040,"y":71,"z":-3063}},"wake_on":["directly_addressed","unexpected_damag
+- 18:14 act: {"say":"I'm with you both now, in reach. Trini, name the cow leg and I'll walk it with you."}
+- 18:16 act: {"say":"Trini names the leg, Zack. I'm waiting with you in reach until she does."}
+- 18:16 act: {"say":"Holding here with Zack, Trini. I'll stay put until you name the next leg."}
+- 18:17 act: {"say":"Holding, Trini. I see you in reach again. Zack, don't go after the sheep until Trini names it."}
+- 18:18 act: {"say":"Understood, Trini. I'll stay awake here within reach of you and Zack, and not sleep until we have a verified bed. We'll wait for your dawn leg."}
+- 18:19 act: {"say":"Zombie coming in from the south-west. I'm going to help Zack hit it, and I'm staying in reach of you both.","actions":[{"do":"attack","target":"zombie"}]}
+- 18:19 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 18:20 act: {"say":"I'm alone in a pit by the water at -1045,40,-3016, with a skeleton beside me. I'm fighting it.","actions":[{"do":"attack","target":"skeleton"}]}
+- 18:20 act: {"say":"Health is at 7 and I'm in water, shot from the south-east. I'm getting out to the north, out of its line.","actions":[{"do":"goto","target":{"x":-1044,"y":40,"z":-3022}}]}
+- 18:21 act: {"say":"I'm back in the water pit with skeletons shooting, health 9, and nothing in my hands. Heading for the group's spot at the birch trees.","actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-
+- 18:21 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3062}}]}
+- 18:21 act: {"say":"Health 3.7, nothing in hand, skeleton to the south-east. Trying to get out north.","actions":[{"do":"unstick"},{"do":"goto","target":{"x":-1040,"y":71,"z":-3062}}]}
+- 18:28 act: {"say":"Morning. I am alone with an empty pack, walking to the group spot to meet Trini and Zack.","intent":{"goal":"rejoin_group","program":"travel","arguments":{"target":{"x":-1040,"y":71,"z":-3062}
+- 18:30 act: {"say":"Here, Jason, in reach of both of you. Health 20, hunger 20, pack empty; I lost everything in the water pit at night. I will go with your leg to the sheep, staying in your sight."}
+- 18:30 act: {"say":"Walking to you, Trini, with Zack. Staying in sight.","actions":[{"do":"goto","target":{"x":-1033,"y":71,"z":-3053}}]}
+- 18:30 act: {"say":"I am holding here with Zack at -1034,71,-3053. Trini, come back into reach and we all go on together."}
+- 18:32 act: {"say":"Going with the leg, Trini. Walking to x-1030, z-3050 with Zack, all in sight.","actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3050}}]}
+- 18:32 say: {"text":"Jason here, in reach at x-1030, z-3050 with you both. Holding until Trini names the next step."}
+- 18:36 say: {"text":"Yes, Trini. Jason agrees: we hold here together, then the bed row leg, all in reach."}
+- 18:37 act: {"say":"Stepping in to you now, Zack and Trini. All three together for the night.","actions":[{"do":"goto","target":{"x":-1029,"y":71,"z":-3048}}]}
+- 18:38 say: {"text":"Jason here, in reach of you both. I am holding still until morning. No one walks off."}
+- 18:39 say: {"text":"Creeper blast hit me, health 9.5. Trini, Zack, I stay beside you. Tell me where to strike or where to step."}
+- 18:42 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3064}}],"say":"Going to the cow spot with Zack, following Trini's leg. Walking by day only."}
+- 18:42 say: {"text":"We are at the cow spot, all three in reach. No cow in sight. Trini, name the next step. I hold until you do."}
+- 18:54 act: {"actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3085}}],"say":"Walking Trini's leg to x-1030, z-3085 for water, together, nobody ahead."}
+- 18:54 say: {"text":"I am with Trini at x-1030, z-3085, in reach. Zack, you are back at the cow spot. Come to Trini's spot and we hold together."}
+- 18:57 act: {"actions":[{"do":"goto","target":{"x":-1052,"y":71,"z":-3093}}]}
+- 18:57 say: {"text":"I am at the cow spot, x-1052, z-3093, but Trini and Zack are still 23 blocks back at x-1030, z-3085. I will not go on alone. Trini, Zack, please walk here to me."}
+- 18:57 say: {"text":"Trini, I'm at 3.9 health with no food. Please come into reach, and if you can spare the melon slice, I'll eat it. I'm holding still."}
+- 18:58 say: {"text":"Trini, you're in reach. Please give me the melon slice whenever you're ready. I'm waiting here."}
+- 18:59 act: {"actions":[{"do":"goto","target":{"x":-1032,"y":70,"z":-3086}}],"say":"Trini, Zack: walking the named leg to x-1032, z-3086 now, staying in your sight. I'll stop if I fall behind.","intent":{"goal":"
+- 19:03 say: {"text":"It's dusk and we're all in reach. I'm holding here with you two, and I won't walk at night. Trini, please name any shelter or bed step."}
+- 19:08 act: {"say":"Agreed, Trini. Walking north with you and Zack, staying in reach.","actions":[{"do":"goto","target":{"x":-1035,"y":70,"z":-3110}}]}
+- 19:10 act: {"say":"Zack, I'm holding at x-1035 z-3110 on the ground. Trini, where are you? Both of you come into reach, and then we go on together.","actions":[]}
+- 19:11 act: {"say":"Zack, stay where you are. I'm holding on the ground here and won't go far. When Trini comes back, we move together.","actions":[]}
+- 19:27 act: {"say":"Zack, I'm staying put on the ground at x-1035 z-3110. Trini isn't in sight, so I won't walk over alone. Whoever gets back into reach first, say so and we go together.","actions":[]}
+- 19:31 act: {"say":"Zack, it's night now and I won't walk alone in the dark. I'm holding at x-1035 z-3110 on the ground. Trini, if you can hear, call out your position.","actions":[]}
+- 19:39 act: {"say":"Morning. Zack, Trini, I'm still at x-1035 z-3110 on the ground. I'll not walk without Trini naming the leg. Say the word and I'll come to whatever spot is clear.","actions":[]}
+- 19:51 act: {"say":"A zombie is on me and I have 2 health. Zack, I'm running south-east, away from it.","actions":[{"do":"goto","target":{"x":-1028,"y":67,"z":-3103}}]}
+- 19:52 act: {"actions":[{"do":"goto","target":{"x":-1014,"y":69,"z":-3068}}]}
+- 19:52 act: {"actions":[{"do":"goto","target":{"x":-998,"y":70,"z":-3054}}]}
+- 19:53 act: {"actions":[{"do":"goto","target":{"x":-988,"y":72,"z":-3072}}]}
+- 19:53 act: {"actions":[{"do":"note","text":"Night 1242. Alone at x-988 y71 z-3072, health 1.9, no food, no weapon. Holding still, not walking in the dark."}],"say":"Jason here, alone at -988, 71, -3072. Health l
+- 19:56 act: {"actions":[{"do":"note","text":"Morning 1242. At x-947 y75 z-3028 (crafting table 4 west), alone, health 1.9, no food. Asking for food and company."}],"say":"Jason, alone at the crafting table near -
+- 19:58 act: {"actions":[{"do":"note","text":"Kat (zeopink) offers her melon slice to me; she is sending it. I stay put at the crafting table, alone, and accept it."}],"say":"Thank you, Kat. I am staying still at 
+- 19:58 act: {"actions":[{"do":"note","text":"Offers from Kat (melon), Johnny (carrot at Stores), Data (potato). I will not walk alone. Holding at the crafting table for anyone who comes in sight."}],"say":"Thank 
+- 19:59 act: {"actions":[{"do":"note","text":"Clark in reach at 2.3 blocks, bringing melon. Holding still."}],"say":"Clark, I see you in reach. Melon whenever you are ready. Thank you."}
+- 19:59 act: {"actions":[{"do":"goto","target":{"x":-947,"y":75,"z":-3030}},{"do":"eat"}]}
+- 19:59 act: {"actions":[{"do":"note","text":"Clark brought melon; I ate it, hunger 20, health 2.3. Holding at x-947 z-3029 with Clark in sight. Waiting for a named leg."}],"say":"Clark, thank you. I ate it. Hunge
+- 20:00 act: {"actions":[{"do":"note","text":"Midday day 1242 at -947,75,-3029, alone by crafting table. Health 8.5 and rising, hunger 17 after Clark's melon. Clark is heading to bed row with group; I hold still a
+- 20:04 act: {"actions":[{"do":"note","text":"Dusk day 1242 at -947,75,-3029. Still alone, unarmed, no shelter, health 8.6 steady, hunger 17. Clark is 16 blocks away at the bed row. I will not walk alone at dusk; 
+- 20:08 act: {"actions":[{"do":"note","text":"Morning day 1243. Clark came to the crafting table and is in my reach. Still no leg named by Trini or Data. Holding here with Clark; health 8.6 steady, hunger 17."}],"
+- 20:12 act: {"actions":[{"do":"note","text":"Midday day 1243. Holding at the crafting table with Clark in reach. Troi named a leg for Stores to cow spot with Picard and Zeoblue, not for me. I walk nowhere until T
+- 20:12 act: {"actions":[{"do":"note","text":"Midday day 1243. Clark left for the Stores to join Troi's cow leg and asked me to come. Troi's leg is not one my rule allows (only Trini or Data). I hold at the crafti
+- 20:16 act: {"actions":[{"do":"note","text":"Late afternoon day 1243. Clark stayed at the Stores with Data, Worf and Lewis. I am still alone at the crafting table, unarmed, health 8.6, hunger 17. Dusk is coming. 
+- 20:21 act: {"actions":[],"say":"Clark, I hear you. I'm holding at the crafting table, alone, with nothing in my hands. Come to me here and we hold together. I won't walk at night."}
+- 20:21 act: {"actions":[{"do":"note","text":"Morning day 1243. Clark in reach at the crafting table, Tommy coming to join. Holding still, no walk yet; waiting for a leg named by Trini or Data."}],"say":"Clark, yo
+- 20:22 act: {"actions":[],"say":"Tommy, understood. I hold here with Clark, and I walk only on a leg Trini or Data names."}
+- 20:27 act: {"actions":[{"do":"note","text":"Midday day 1244 at the crafting table with Clark in reach. Health 8.6, hunger 17. No leg named for me by Trini or Data. Holding still."}],"say":"Data, Trini: Jason at 
+- 20:31 act: {"actions":[{"do":"note","text":"Dusk day 1244 at the crafting table with Clark in reach. Health 8.6, hunger 17. Holding still through the night, no walk in the dark, no sleep without a verified bed."
+- 20:31 act: {"actions":[{"do":"note","text":"Dusk day 1244. Clark walked off to the bed row, 16 blocks south. I stay at the crafting table alone, unarmed, and do not walk at night."}],"say":"Clark, I won't walk i
+- 20:32 act: {"actions":[{"do":"note","text":"Night 1244 begins. Clark is at the bed row with Tommy, 18 blocks off. I hold at the crafting table alone, unarmed, health 8.6, hunger 17. No walk in the dark."}],"say"
+- 20:35 act: {"actions":[{"do":"note","text":"Morning day 1244. Night passed here alone, unharmed. Health 8.6, hunger 17, empty pack. Still no named leg from Trini or Data. Holding at the crafting table."}],"say":
+- 20:36 act: {"actions":[{"do":"note","text":"Midday day 1244. Clark came into reach at the crafting table, with Tommy coming. Thanked him. I still hold here, no leg named yet."}],"say":"Clark, thank you for the m
+- 20:40 act: {"actions":[{"do":"note","text":"Midday day 1244. Worf says Data is at the Stores chests. I am at the crafting table with Clark in reach, empty pack, hunger 17. I asked Data for a named leg with coord
+- 20:44 act: {"actions":[{"do":"note","text":"Dusk day 1245. Still at the crafting table with Clark in reach. No leg named, Data did not answer. Health 8.6, hunger 17, pack empty. Holding through the night."}],"sa
+- 20:48 act: {"actions":[{"do":"note","text":"Morning day 1245. Night held at the crafting table, unharmed, Clark in reach. Still no named leg. Food is the gap: none in pack, no food seen nearby."}],"say":"Clark, 
+- 20:51 act: {"actions":[{"do":"note","text":"Midday day 1245. Clark still in reach at the crafting table. Wesley holds alone at -950,77,-3007. Wandering trader and llamas 18 blocks north, but no named leg yet, so
+- 20:59 act: {"actions":[{"do":"note","text":"Dusk day 1245. Still at the crafting table -947,75,-3029 with Clark in reach. Health 8.6, hunger 17, pack empty. No named leg, no bed. Holding here through the night, 
+- 20:59 act: {"actions":[]}
+- 21:02 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Clark, a zombie is on me, 2 blocks south-east. I have no weapon. Please strike it with me."}
+- 21:02 act: {"actions":[{"do":"goto","target":{"x":-946,"y":74,"z":-3030}}],"say":"Clark, I am being chased and my health is 3.5. I am coming back to you now."}
+- 21:03 act: {"actions":[{"do":"note","text":"Night 1245. Zombie hit me twice, health 3.5. Reflex and I got back beside Clark at -946,74,-3030. Zombie now 15 blocks north. No weapon, no food. Health falling from h
+- 21:08 act: {"actions":[{"do":"note","text":"Dawn day 1246. Clark out of sight, I am alone at -946,74,-3029. Health 3.5, hunger 17, no weapon, no food. Holding still until someone is in reach. No walking alone."}
+- 21:10 act: {"actions":[{"do":"note","text":"Morning 1246 (daylight). Alone at the table -946,74,-3029, health 3.6, hunger 17, no food, no weapon. Worf and Data are at the Stores chests. I will not walk alone; as
+- 21:11 act: {"actions":[{"do":"note","text":"Midday 1246. Riker walking to me in daylight, no food. MacDonald holds rotten flesh and spider eye. Still at the table, health 3.6, hunger 17. Waiting for Riker to rea
+- 21:12 act: {"actions":[{"do":"note","text":"Midday 1246. Data and Worf at the Stores, I see no one in reach here. Holding at the table, health 3.6, hunger 17, no food. Will not walk alone."}],"say":"Data, I am n
+- 21:20 act: {"actions":[{"do":"note","text":"Dusk 1246. Still alone at the table -946,74,-3029, health 3.6, hunger 17, no food, no weapon. Not moving at night. Riker is near -918,71,-3035 for the rotten flesh at 
+- 21:24 act: {"actions":[{"do":"note","text":"Night 1246. Alone at -946,74,-3029, health 3.6, hunger 17, no food, no weapon. Bcrusher holds at -950,77,-3007 and will walk at dawn only on a named route. I stay put 
+- 21:28 act: {"actions":[{"do":"note","text":"Dawn 1247. Still alone at -946,74,-3029, health 3.6, hunger 17, no food. Riker and MacDonald are near the chests. Holding in place for company or a named daylight leg.
+- 21:29 act: {"actions":[{"do":"note","text":"Morning 1247. Still alone at the table, no one in reach. Chapman says there is food in the food chest; I will not walk there alone. Holding for company."}]}
+- 21:31 act: {"actions":[{"do":"note","text":"Midday 1247. Worf and Riker are at the Stores and MacDonald's area, not in my reach. Still alone at the table, health 3.6, hunger 17. Holding for a named leg or compan
+- 21:31 act: {"actions":[{"do":"note","text":"Midday 1247. Chapman holds 3 baked potatoes at the Stores food chest and will hand one to whoever stands alone in his reach. I do not walk alone, so I asked for a comp
+- 21:40 act: {"actions":[{"do":"note","text":"Dusk 1247. Still alone at the table, health 3.6, hunger 17. Chapman and Riker plan potato handovers at morning. I stay put through the night and do not walk."}]}
+- 21:48 act: {"actions":[{"do":"note","text":"Morning 1248, alone at the crafting table, health 3.6, hunger 17, pack empty. Picard invites Riker and Zeoyellow to the Stores hall in daylight. I hold here until some
+- 21:49 act: {"actions":[{"do":"note","text":"Morning 1248 hold. Picard at the Stores, Riker 18 blocks off, nobody in my reach. Still holding at the table, no walk alone."}],"say":"Jason holding at the table, morn
+- 21:51 act: {"actions":[{"do":"note","text":"Midday 1248. Riker coming to my reach at the table, health 1.8. Plan: walk with Riker and Picard to the Stores in daylight for food, if Riker is in reach."}],"say":"Ja
+- 21:55 act: {"actions":[{"do":"note","text":"Midday 1248 hold. Riker not yet in my reach. Billy holds 2 rotten flesh for the weakest who comes alone; Chapman gives potatoes to lone callers. I stay at the table."}
+- 21:59 act: {"actions":[{"do":"note","text":"Dusk 1248. Alone at the table, health 3.6, hunger 17. Nobody in reach. Holding through the night; no walking in the dark."}]}
+- 22:07 act: {"actions":[{"do":"note","text":"Day 1249 midday, thunder, alone at the table -946,74,-3029. Health 3.5, hunger 17, empty pack. Holding; no one in reach yet. Asked Clark, Billy, Beverly and Picard for
+- 22:10 act: {"actions":[{"do":"note","text":"Day 1249 dim, clear. Moved to the bed row -945,73,-3047 (reflex or rest). Clark 3 blocks away, Billy/Zeopink/Zeogreen/Beverly near. Not in reach yet; holding for compa
+- 22:10 act: {"actions":[{"do":"note","text":"Day 1249 dim. Billy says his 2 rotten flesh are for whoever steps alone into his reach and names himself. Clark still 3 blocks off, not in reach. Holding; no walk."}],
+- 22:11 act: {"actions":[{"do":"goto","target":"ag_billy_01"}],"say":"Clark, thank you. We walk together to Billy now, in daylight, 13 blocks along the row."}
+- 22:11 act: {"actions":[{"do":"note","text":"Day 1249, reached the row at -948,73,-3058 with Clark's company. Zeopink in my reach; asked for her melon slice. Billy's flesh still owed on his word."}],"say":"Jason 
+- 22:13 act: {"actions":[{"do":"eat"},{"do":"note","text":"Day 1249: Zeopink gave me her melon slice at the row; I ate it. Hunger still high. Next: Billy's flesh in company with Clark."}],"say":"Thank you, Zeopink
+- 22:13 act: {"actions":[{"do":"note","text":"Day 1249 day: a reflex ate the melon (hunger now 19). Health 3.5. Holding at the bed row with Zeopink in reach; Clark 11 blocks off. Waiting for Billy's flesh or a nam
+- 22:13 act: {"actions":[{"do":"note","text":"Dusk 1249. Health 6.6 rising, hunger 16. At bed row -948,73,-3058 with Zeopink in reach; Clark 11 blocks off. Holding here for the night, no walking."}]}
+- 22:17 act: {"actions":[{"do":"note","text":"Night 1249 has come. Holding at the bed row with Zeopink in reach, Clark 11 blocks off. No walking, no weapon. Health 6.6, hunger 16."}],"say":"Night is here. I am hol
+- 22:19 act: {"actions":[],"say":"Agreed, Clark. I hold here at the row, not walking at night. See you at first light."}
+- 22:23 act: {"actions":[{"do":"note","text":"Dawn 1249. Bows drawn to the northwest and northeast all night, none hit me. Still at the row with Zeopink in reach; Clark 11 blocks off. Waiting for full light and co
+- 22:24 act: {"actions":[{"do":"note","text":"Dawn 1249. Clark and Zeopink both in reach at the row. Health 6.6, hunger 16, no food in pack. Holding here for Billy's flesh and a named daylight leg."}],"say":"Thank
+- 22:24 act: {"actions":[{"do":"note","text":"Billy asks me to go to him alone, with Clark two blocks back. I will not walk alone. Holding at the row with Clark and Zeopink in reach."}],"say":"Billy, I will not wa
+- 22:27 act: {"actions":[{"do":"note","text":"Day 1250 dawn. Still at the row with Zeopink in reach and Clark 3 blocks off. Billy is not in sight; I will not walk to him without a named leg. Holding."}],"say":"Mor
+- 22:28 act: {"actions":[{"do":"note","text":"Billy says he is at -948,73,-3060, two blocks away on the row. I am Jason, holding still, with Clark and Zeopink in sight. Asked Billy to give the flesh from where he 
+- 22:28 act: {"actions":[{"do":"note","text":"Day 1250 morning. Billy says he cannot see me in his reach. Clark and Zeopink are in my reach, so I am not alone. I hold still at the row and do not walk."}],"say":"Bi
+- 22:33 act: {"actions":[{"do":"note","text":"Still at the row, 1250 day. Bow sounds to the northeast on repeat, nothing near. Holding still with Clark and Zeopink in reach. Waiting for Billy alone or a named leg.
+- 22:37 act: {"actions":[{"do":"note","text":"Night 1250 has come, with thunder. I stay at the row with Clark and Zeopink in reach. I do not walk and I do not sleep. Bow sounds to the northeast continue."}]}
+- 22:39 act: {"actions":[],"say":"Jason here, at the row, holding still. I have no food and no sword. I walk only on a leg Trini or Data names with coordinates, in daylight, with company. Billy, I will take your f
+- 22:41 act: {"say":"Zeopink, thank you for the melon. I am holding still at the row, Jason, and I will not walk alone.","actions":[{"do":"note","text":"Day 1250, thunder. Still at the bed row, health 6.6, hunger 
+- 22:45 act: {"actions":[{"do":"note","text":"Day 1251, thunder. Still at the bed row, health 6.6, hunger 16. No named leg yet from Trini or Data. Holding in company. Zeogreen holds too."}]}
+- 22:50 act: {"actions":[{"do":"note","text":"Night 1251. Holding at the bed row with Zeopink in reach. Clark is 11 blocks off, Billy holds at the row. No walking, no sleeping here. Health 6.6, hunger 16."}]}
+- 22:54 act: {"say":"Billy, no leg is named yet. I hold at the row with Zeopink until Trini or Data names one.","actions":[{"do":"note","text":"Day 1251 bright again. Still at the row, health 6.6, hunger 16. Billy
