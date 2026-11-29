@@ -10,3 +10,4 @@
 - Waking 1493, day 1251 (morning). Recalled summary, read play skill. Still no status, wait, act, say or look; no mcp__geldar__ tool listed. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
 - Waking 1494, day 1251 (morning). Recalled summary, read play skill. Still no status, wait, act, say or look; no mcp__geldar__ tool listed. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
 - Waking 1495, day 1251 (morning). Recalled summary, read play skill. status is not in my hand (mcp__geldar__status: no such tool); wait, act, say and look are missing too. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
+- Waking 1496, day 1251 (morning). Recalled summary, read play skill. mcp__geldar__status is still "No such tool available"; wait, act, say and look are not in my hand. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
