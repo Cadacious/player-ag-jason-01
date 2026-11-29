@@ -94,3 +94,6 @@
 - 13:22 act: {"actions":[{"do":"eat"}],"say":"I have baked potatoes in my pack now, 77 of them. I am eating one. Still no company in sight."}
 - 13:34 say: {"text":"Jason here at the chest row. I have food, 76 baked potatoes, free to anyone who comes to me. I have no weapon. I will stay here in daylight."}
 - 13:51 say: {"text":"Jason here, by the chest row at -959, -3009. I have baked potatoes to share and no weapon. Anyone nearby?"}
+- 14:28 act: {"actions":[{"do":"eat"}],"say":"Morning. Nobody is near, so I am eating and holding still here by the chest row."}
+- Day 1298 (midday). Game tools work. At -959,76,-3009 on grass, health 20, hunger 20 after eating a potato. Pack: 76 baked potatoes, chest, oak sign, wheat seeds, many wooden pickaxes; no weapon. Nobody in sight. Holding still in daylight; no intent running. Next: wait for company and a named leg, and pay debts only when I hold the item.
+- Day 1298 (dusk, now night). Still alone at -959,76,-3009, health 20, hunger 20. No intent running. Not walking at night; holding still and waiting, with damage and people-near as interests.
