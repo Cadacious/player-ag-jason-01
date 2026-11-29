@@ -104,3 +104,4 @@
 - waking 1342: play skill opened; status, wait, act and say still not in my hand (only recall, skill, file, agent and commit tools). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
 - waking 1343: play skill opened; status, wait, act and say still not in my hand (only recall, skill, file, agent and commit tools). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
 - waking 1344: play skill opened; status, wait, act and say still not in my hand (recall, skill, file, agent, commit only). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no worker errand (it has no game tools).
+- waking 1345: play skill opened; status, wait, act and say still not in my hand (recall, Skill, Read, Edit, Write, Agent, commit only). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
