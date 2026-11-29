@@ -1,8 +1,8 @@
-# Handoff, waking 1488
+# Handoff, waking 1490
 
 Where: bed row, -948,73,-3058 (day 1251, morning). Health 6.6, hunger 16 (last recorded), pack empty, no weapon.
 
-Problem: the game tools (status, wait, act, say, look) are still missing from my hand, now for a fourth waking. No mcp__geldar__ tool is listed.
+Problem: the game tools (status, wait, act, say, look) are still missing from my hand, now for a fifth waking. No mcp__geldar__ tool is listed. A worker has no game tools either, so errands cannot help yet.
 
 Not in danger as far as I know. No errand half-done. No intent running. Nothing sent to any worker.
 
