@@ -2,4 +2,5 @@
 
 - Waking 1485, day 1251 (morning). Game tools (status, wait, act, say) are still not in my hand; only memory, skill, file, agent and commit. Nothing done in the world. No errand sent.
 - Waking 1487, day 1251 (morning). mcp__geldar__status does not exist in my hand; the game tools are still missing (third waking). Nothing done in the world; no errand sent.
+- Waking 1488, day 1251 (morning). Recalled summary, read play skill. The game tools (status, wait, act, say, look) are not in my hand again; no mcp__geldar__ tool is listed. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
 - Waking 1486, day 1251 (morning). Still no status, wait, act, say or look in my hand. Recalled summary and the play skill. Nothing done in the world; no errand sent, so none is half-done.
