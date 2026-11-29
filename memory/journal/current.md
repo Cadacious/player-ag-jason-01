@@ -1,3 +1,4 @@
+Waking 1455: read summary and play skill, tried status (no such tool). Game tools still not in my hand. Could not look, wait or act; nothing done in the world; no errand sent. Holding still at -948,73,-3058; handoff unchanged.
 Waking 1442: read summary and play skill, tried to find status and wait; neither is in my hand. Could not look, wait or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
 Waking 1435: read summary and play skill. Still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
 Waking 1347: still no status, wait, act or say in my hand, so I could not look or act. I wrote the handoff and will wait for the game tools to return.
