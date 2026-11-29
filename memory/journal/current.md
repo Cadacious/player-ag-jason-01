@@ -127,3 +127,4 @@ Waking 1477 (number as given): read summary and play skill, then journal. status
 Waking 1480: read summary and play skill. status, wait, act, say and look are still not in my hand (recall, skill, file, agent, commit only).
 Waking 1481: read summary, play skill and journal. Same missing game tools. Nothing done in the world; no errand sent. Holding still at -948,73,-3058; handoff unchanged. Nothing done in the world; no errand sent. Holding still at -948,73,-3058; handoff unchanged.
 129	Waking 1482: read summary and play skill. status, wait, act, say, look and see are still not in my hand (recall, skill, file, agent, commit only). Nothing done in the world; no errand sent. Holding still at -948,73,-3058; handoff unchanged.
+Waking 1483: read summary and play skill, then journal and handoff. Still no game tools (status, wait, act, say, look, see) in my hand. Nothing done in the world; no errand sent. Holding still at -948,73,-3058; handoff unchanged.
