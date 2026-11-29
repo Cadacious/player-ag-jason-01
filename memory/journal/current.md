@@ -109,3 +109,5 @@
 - 14:59 act: {"intent":{"goal":"return_to_chest_row","program":"travel","arguments":{"target":{"x":-959,"y":77,"z":-3008}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"
 - 15:07 act: {"intent":{"goal":"explore_short_leg","program":"explore","arguments":{"legs":1,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addr
 - 15:07 act: {"intent":{"goal":"return_to_chest_row","program":"travel","arguments":{"target":{"x":-959,"y":77,"z":-3008}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"
+- 15:48 say: {"text":"I am here at the chest row in daylight, alone, holding still. Anyone near who needs food, say so."}
+- Day 1302 (midday). Status ok, alone at -959,76,-3008 on grass, health 20, hunger 20. Said I have food and am alone. No one near; no sticks or planks, so no sword yet. Holding still; waiting with people-near, hurt and night as interests.
