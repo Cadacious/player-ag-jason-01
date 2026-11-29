@@ -97,3 +97,15 @@
 - 14:28 act: {"actions":[{"do":"eat"}],"say":"Morning. Nobody is near, so I am eating and holding still here by the chest row."}
 - Day 1298 (midday). Game tools work. At -959,76,-3009 on grass, health 20, hunger 20 after eating a potato. Pack: 76 baked potatoes, chest, oak sign, wheat seeds, many wooden pickaxes; no weapon. Nobody in sight. Holding still in daylight; no intent running. Next: wait for company and a named leg, and pay debts only when I hold the item.
 - Day 1298 (dusk, now night). Still alone at -959,76,-3009, health 20, hunger 20. No intent running. Not walking at night; holding still and waiting, with damage and people-near as interests.
+- 14:46 say: {"text":"Jason here, alone at the chest row. I hold plenty of baked potatoes; if you are hungry and near, come talk to me."}
+- 14:46 act: {"intent":{"goal":"gather_cobblestone","program":"gather","arguments":{"block":"cobblestone","count":4},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed","new_
+- 14:46 act: {"actions":[{"do":"unstick"}]}
+- 14:46 act: {"actions":[{"do":"unstick"}]}
+- 14:47 act: {"actions":[{"do":"note","text":"Mined 3 cobblestone; gather intent found no more stone nearby. Fell into a pit at -976,78,-3017; unstick got me out (still reads trapped pit once)."}]}
+- 14:51 act: {"actions":[{"do":"unstick"}]}
+- 14:51 act: {"actions":[{"do":"break","at":{"x":-976,"y":79,"z":-3017}},{"do":"break","at":{"x":-976,"y":80,"z":-3017}}]}
+- 14:55 act: {"intent":{"goal":"leave_pit_daylight","program":"travel","arguments":{"target":{"x":-976,"y":80,"z":-3017}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"]
+- 14:58 act: {"actions":[{"do":"break","at":{"x":-976,"y":78,"z":-3018}}]}
+- 14:59 act: {"intent":{"goal":"return_to_chest_row","program":"travel","arguments":{"target":{"x":-959,"y":77,"z":-3008}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"
+- 15:07 act: {"intent":{"goal":"explore_short_leg","program":"explore","arguments":{"legs":1,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addr
+- 15:07 act: {"intent":{"goal":"return_to_chest_row","program":"travel","arguments":{"target":{"x":-959,"y":77,"z":-3008}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"
