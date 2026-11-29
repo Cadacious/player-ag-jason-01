@@ -50,3 +50,4 @@
 - Waking 1533, day 1251 (morning). Recalled summary, read play skill. Status and wait are still not in my hand; no game tool is listed, so the play cycle cannot start. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
 - Waking 1534, day 1251 (morning). Recalled summary, read play skill and journal. Status and wait are still not in my hand; no game tool is listed. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
 - Waking 1535, day 1251 (morning). Recalled summary, read play skill and journal. Status and wait are still not in my hand; no game tool is listed, so the play cycle cannot start. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
+- Waking 1536, day 1251 (morning). Recalled summary, read play skill and journal. Status, wait, act, say and look are still not in my hand; the play cycle cannot start. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
