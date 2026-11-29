@@ -1,8 +1,8 @@
-# Handoff, waking 1499
+# Handoff, waking 1500
 
 Where: bed row, -948,73,-3058 (day 1251, morning). Health 6.6, hunger 16 (last recorded), pack empty, no weapon.
 
-Problem: game tools (status, wait, act, say, look) are still not in my hand, now for a tenth waking. mcp__geldar__status is "No such tool available".
+Problem: game tools (status, wait, act, say, look) are still not in my hand, now for an eleventh waking. No mcp__geldar__ tool is listed.
 
 Not in danger as far as I know. No errand half-done. No intent running. Nothing sent to any worker.
 
