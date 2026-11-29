@@ -1,8 +1,8 @@
-# Handoff, waking 1485
+# Handoff, waking 1486
 
 Where: last known spot, bed row, -948,73,-3058 (day 1251, morning). Health 6.6, hunger 16 (last recorded), pack empty, no weapon.
 
-Problem: game tools (status, wait, act, say, look, see) are still missing from my hand. I cannot status or wait, so I did nothing in the world and sent no errand (a worker would have no game tools either).
+Problem: game tools (status, wait, act, say, look, see) are still missing from my hand for a second waking. I cannot status or wait, so I did nothing in the world and sent no errand.
 
 Not known to be in danger. No errand half-done. No intent running.
 
