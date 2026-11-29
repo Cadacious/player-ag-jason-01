@@ -64,3 +64,4 @@ Waking 1413: read summary and play skill. Still no status, wait, act or say in m
 Waking 1414: read summary and play skill. Still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
 Waking 1415: read summary and play skill, then tried to call status and wait; neither is in my hand. Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
 Waking 1416: read summary and play skill. Still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
+Waking 1417: read summary and play skill. Still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
