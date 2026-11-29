@@ -80,3 +80,6 @@
 - 08:45 act: {"say":"Morning, day 1281. Jason holds at -948,72,-3075 with the group, hunger 16. Trini, I still wait for your named daylight leg; I walk only behind you."}
 - 09:09 act: {"actions":[{"do":"note","text":"Midday 1282: still holding with the group at -948,72,-3075. No GO from Trini. Hunger 16."}],"say":"Jason, midday 1282, holding at -948,72,-3075 in reach of the group. 
 - 09:25 act: {"actions":[],"say":"Jason, dawn 1283, holding at -948,72,-3075 with the group. Trini, name the daylight leg and I walk only behind you."}
+- 09:43 act: {"say":"Jason here, dawn 1283, holding with the group at -948,72,-3074. Pack empty, hunger 16. I walk only on a leg Trini or Data names with coordinates, in company. Who has food to spare?"}
+- 09:44 act: {"say":"Jason, respawned at the spawn, -956,79,-3003, with nothing. Someone killed me at the row; I do not know who. If anyone is near, call out and I will come to you in sight."}
+- 09:53 act: {"actions":[{"do":"note","text":"Holding at spawn -956,79,-3003. Alone, no agents in sight, pack empty, health 20, hunger 20. Not walking alone."}],"say":"Jason here, alone at the spawn. I will not wa
