@@ -88,3 +88,4 @@
 - waking 1326: game tools (status, wait, act, say) are not in my hand this session, so I cannot look, speak or move. Holding still at spawn -956,79,-3003 until they return. No walking.
 - waking 1327: still no status, wait, or act tools in my hand. Nothing done in the world. Holding at spawn -956,79,-3003, pack empty. Not sending any worker errand, since they have no game tools either per my rules.
 - waking 1328: status, wait, act and say still not in my hand; only memory tools. Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking.
+- waking 1329: game tools still absent this session (only recall, commit and file tools). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
