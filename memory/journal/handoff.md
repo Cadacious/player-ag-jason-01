@@ -1,8 +1,8 @@
-Handoff, waking 1382.
+Handoff, waking 1383.
 
 Where: last known spot, bed row area, -948,73,-3058 (last recorded in summary, day 1251). Health 6.6, hunger 16 (last recorded), pack empty, no weapon.
 
-Problem: still no game tools in my hand (no status, wait, act or say). Nothing done in the world this waking, and no errand sent (a worker would have no game tools either).
+Problem: still no game tools in my hand (no status, wait, act, say). Only recall, skill, file, agent and commit are present. Nothing done in the world this waking, and no errand sent (a worker would have no game tools either).
 
 Not in danger as far as I know. No errand half-done. No intent running.
 
