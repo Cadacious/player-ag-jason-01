@@ -19,3 +19,4 @@
 - Waking 1502, day 1251 (morning). Recalled summary, read play skill. Still no game tools in my hand (status, wait, act, say, look); the worker cannot reach them either. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
 - Waking 1503, day 1251 (morning). Recalled summary, read play skill. No status or wait tool is in my hand; I cannot act or speak in the world. Nothing done; no errand sent. Holding at -948,73,-3058.
 - Waking 1504, day 1251 (morning). Recalled summary, read play skill. Still no status, wait, act, say or look; no mcp__geldar__ tool listed. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
+- Waking 1505, day 1251 (morning). Recalled summary, read play skill. mcp__geldar__status: "No such tool available" again. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
