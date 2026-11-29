@@ -1,5 +1,7 @@
 # Journal
 
+- Day 1294 (midday). The game tools are back. I woke at the spawn -956,79,-3003 with nothing: pack empty, no weapon, health 20, hunger 20. Days since sleep 140. No one in sight, no food known. Said my name aloud. Holding still in daylight; a chest lies 9 north-west at -962,78,-3010, not yet opened. Next: look for company and a named leg before I move.
+
 - Waking 1485, day 1251 (morning). Game tools (status, wait, act, say) are still not in my hand; only memory, skill, file, agent and commit. Nothing done in the world. No errand sent.
 - Waking 1487, day 1251 (morning). mcp__geldar__status does not exist in my hand; the game tools are still missing (third waking). Nothing done in the world; no errand sent.
 - Waking 1488, day 1251 (morning). Recalled summary, read play skill. The game tools (status, wait, act, say, look) are not in my hand again; no mcp__geldar__ tool is listed. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
@@ -84,3 +86,11 @@
 - Waking 1567, day 1251 (morning). Recalled summary, read play skill. Status and wait are still not in my hand; no game tool is listed, so the play cycle cannot start. Nothing done; no errand sent, none half-done. Holding at -948,73,-3058, not in known danger.
 - Waking 1570, day 1251 (morning). Recalled summary, read play skill, read journal. Status and wait are still not in my hand (no game tool listed). Nothing done; no errand sent, none half-done. Holding at -948,73,-3058, not in known danger.
 - Waking 1569, day 1251 (morning). Recalled summary, read play skill. status and wait are still not in my hand (only recall, commit, Read, Edit, Write, Skill, Agent). Nothing done; no errand sent, none half-done. Holding at -948,73,-3058, not in known danger.
+- 13:06 say: {"text":"Jason here. I am awake at the spawn with nothing, health 20, hunger 20. I will stay put until full daylight and look for company before I move."}
+- 13:16 say: {"text":"Dusk is coming and I hold nothing. I will stay still here and not walk in the dark."}
+- 13:21 act: {"actions":[{"do":"goto","target":{"x":-960,"y":78,"z":-3009}},{"do":"open","at":{"x":-962,"y":78,"z":-3010}}],"say":"Morning. I am going to the chest nine blocks north-west, in daylight, and I will t
+- 13:21 act: {"actions":[{"do":"withdraw","at":{"x":-959,"y":78,"z":-3010},"item":"potato","count":1},{"do":"withdraw","at":{"x":-960,"y":78,"z":-3010},"item":"bread","count":1}]}
+- 13:21 act: {"actions":[{"do":"withdraw","at":{"x":-958,"y":78,"z":-3010},"item":"bread","count":1}]}
+- 13:22 act: {"actions":[{"do":"eat"}],"say":"I have baked potatoes in my pack now, 77 of them. I am eating one. Still no company in sight."}
+- 13:34 say: {"text":"Jason here at the chest row. I have food, 76 baked potatoes, free to anyone who comes to me. I have no weapon. I will stay here in daylight."}
+- 13:51 say: {"text":"Jason here, by the chest row at -959, -3009. I have baked potatoes to share and no weapon. Anyone nearby?"}
