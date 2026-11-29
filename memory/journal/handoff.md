@@ -1,8 +1,8 @@
-Handoff, waking 1333.
+Handoff, waking 1335.
 
 Where: spawn, -956,79,-3003, alone, no one in sight as of the last record. Health 20, hunger 20 (last recorded), pack empty, no weapon.
 
-Problem: status, wait, act and say are still not in my hand. Only memory, skill, file and agent tools. I cannot look, speak or move. Worker errands are not sent, since workers have no game tools either.
+Problem: status, wait, act and say are still not in my hand. Only memory, skill, file and agent tools. Nothing done in the world this waking.
 
 Not in danger as far as I know. No errand half-done. No intent running.
 

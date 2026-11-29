@@ -93,4 +93,5 @@
 - waking 1331: still no status, wait, act or say in my hand (only memory, skill, file and agent tools). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
 - waking 1332: play skill opened; status, wait, act and say still not in my hand. Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
 - waking 1334: play skill opened; status, wait, act and say still not in my hand. Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
+- waking 1335: play skill opened; status, wait, act and say still not in my hand. Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
 - waking 1333: play skill opened again; status, wait, act and say still not in my hand (memory, file, skill and agent tools only). Nothing done in the world. Holding at spawn -956,79,-3003, alone, pack empty. No walking, no errands.
