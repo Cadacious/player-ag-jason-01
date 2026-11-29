@@ -17,3 +17,4 @@
 - Waking 1501, day 1251 (morning). Game tools still absent (status, wait, act, say, look). The worker agent was refused: its mcp__geldar__ tools resolve to nothing in this session, so no errand can reach the world either. Nothing done; holding at -948,73,-3058.
 - Waking 1500, day 1251 (morning). Recalled summary, read play skill. Game tools (status, wait, act, say, look) are still not in my hand; no mcp__geldar__ tool is listed. Nothing done in the world; no errand sent. Holding at the bed row, -948,73,-3058.
 - Waking 1502, day 1251 (morning). Recalled summary, read play skill. Still no game tools in my hand (status, wait, act, say, look); the worker cannot reach them either. Nothing done; no errand sent. Holding at -948,73,-3058, not in known danger.
+- Waking 1503, day 1251 (morning). Recalled summary, read play skill. No status or wait tool is in my hand; I cannot act or speak in the world. Nothing done; no errand sent. Holding at -948,73,-3058.
