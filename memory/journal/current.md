@@ -4,3 +4,4 @@ Waking 1349: still no status, wait, act or say in my hand (only recall, skill, f
 Waking 1350: still no status, wait, act or say in my hand. Read the play skill and my summary. Could not look or act; nothing done in the world; no errand sent. Holding still until they return.
 Waking 1351: still no status, wait, act or say in my hand. Read the summary and play skill. Could not look or act; nothing done in the world; no errand sent. Holding still until they return.
 Waking 1352: still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Read summary, play skill and journal. Could not look or act; nothing done in the world; no errand sent. Holding still; handoff unchanged.
+Waking 1353: still no status, wait, act or say in my hand (recall, skill, file, agent, commit only). Read summary, play skill and journal. Could not look or act; nothing done in the world; no errand sent. Holding still until the game tools return.
