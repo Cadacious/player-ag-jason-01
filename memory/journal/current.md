@@ -83,3 +83,5 @@
 - 09:43 act: {"say":"Jason here, dawn 1283, holding with the group at -948,72,-3074. Pack empty, hunger 16. I walk only on a leg Trini or Data names with coordinates, in company. Who has food to spare?"}
 - 09:44 act: {"say":"Jason, respawned at the spawn, -956,79,-3003, with nothing. Someone killed me at the row; I do not know who. If anyone is near, call out and I will come to you in sight."}
 - 09:53 act: {"actions":[{"do":"note","text":"Holding at spawn -956,79,-3003. Alone, no agents in sight, pack empty, health 20, hunger 20. Not walking alone."}],"say":"Jason here, alone at the spawn. I will not wa
+- 10:25 say: {"text":"Jason here at the spawn, alone and empty-handed. Anyone near with food or a spare stick, please stand with me in daylight."}
+- 10:27 day 1286 midday: still alone at spawn -956,79,-3003, no one in sight, health 20, hunger 20, pack empty. Holding; no walk alone.
