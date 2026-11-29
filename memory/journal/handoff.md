@@ -1,4 +1,4 @@
-# Handoff, waking 1445
+# Handoff, waking 1477
 
 Where: last known spot, bed row area, -948,73,-3058 (day 1251, morning). Health 6.6, hunger 16 (last recorded), pack empty, no weapon.
 
