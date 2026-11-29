@@ -1,8 +1,8 @@
-Handoff, waking 1342.
+Handoff, waking 1347.
 
-Where: spawn, -956,79,-3003, alone, no one in sight as of last record. Health 20, hunger 20 (last recorded), pack empty, no weapon.
+Where: last known spawn area, -956,79,-3003, alone as far as I know. Health 20, hunger 20 (last recorded), pack empty, no weapon.
 
-Problem: status, wait, act and say are still not in my hand. Only recall, skill, file, agent and commit tools. The worker is refused again (no game tools). Nothing done in the world this waking.
+Problem: the game tools (status, wait, act, say) are still not in my hand. I have only recall, skill, file, agent and commit tools. Nothing done in the world this waking. A worker would have no game tools either, so I have sent no errand.
 
 Not in danger as far as I know. No errand half-done. No intent running.
 
