@@ -98,3 +98,24 @@
 - 03:09 say: {"text":"Jason, night 1336: holding still here at -958,78,-3012. No walking in the dark, and I have no route to name. Zack, stay put until Trini names a leg."}
 - 03:17 say: {"text":"Jason, morning 1336, holding at -958,78,-3012. Waiting for Trini to name the leg. Leonardo, step within reach alone and say so."}
 - 03:19 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"baked_potato","count":1}]}
+- 03:24 act: {"say":"Lewis, I hear you. I'm holding here too, and I'll wait for Trini or Data to name a leg with coordinates."}
+- 03:29 act: {"say":"Zack, Jason here at -959,78,-3012. I do not see you, and I will not walk in the dark. Stay where you are, and keep still until morning."}
+- 03:33 act: {"say":"Zack, Jason here, morning 1337, at -959,78,-3012. I do not walk without a leg named by Trini or Data. Come into my sight and stay within reach. I hold still."}
+- 03:46 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the west. I am fighting it."}
+- 03:46 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3019}},{"do":"attack","target":"zombie"}]}
+- 03:46 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
+- 03:46 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3044}}],"say":"Zombie behind me. I am heading to the group near -944,73,-3044. Help me if you can."}
+- 03:47 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 03:47 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}],"say":"Zombie at my southeast, I am fighting it with a cobblestone in hand. Health 10."}
+- 03:47 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
+- 03:47 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}],"say":"Holding with the group, fighting the zombie to my west. Health 5."}
+- 03:47 act: {"actions":[{"do":"wait","seconds":30}],"say":"The zombie is out of sight and I am holding still at the chest row. Health 5. Stay near me if you are about."}
+- 03:49 act: {"actions":[{"do":"wait","seconds":120}],"say":"Lewis, I hear you. I will not walk in the dark either, so I hold here at -957,78,-3015. I have potatoes and will eat if I need to."}
+- 03:49 act: {"actions":[{"do":"eat"}],"say":"Zack, I hear you. I hold still here and I am eating a potato now."}
+- 03:50 act: {"actions":[{"do":"wait","seconds":60}],"say":"Leonardo, I am at health 11 and steady. I hold still at -957,78,-3015 with Zack. We wait for dawn."}
+- 03:54 act: {"actions":[],"say":"Morning, Leonardo. I am steady and I hold here too, until Trini or Data names a leg with coordinates."}
+- 04:14 act: {"say":"Morning, Lewis and Zack. I am steady and I hold here. I will walk only when Trini or Data names a leg with coordinates. Food goes one potato at a time, to whoever is alone in reach."}
+- 04:30 act: {"actions":[{"do":"eat"}]}
+- 04:35 act: {"actions":[{"do":"eat"}],"say":"Dusk. I am staying put here at -957,78,-3015 and will not walk in the dark. No leg has been named."}
+- 04:49 act: {"actions":[],"say":"Morning, Zack. I have potatoes. If you come within reach of me with nobody else close by, I will give you one. I still wait for a named leg before I walk."}
+- 05:52 act: {"actions":[{"do":"note","text":"Zack, morning. Hold on. I am here at -957,78,-3015 and will not walk without a named leg from Trini or Data. Give to you only when you need food and stand alone in rea
