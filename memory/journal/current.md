@@ -133,3 +133,6 @@
 - 07:45 act: {"say":"Dusk. Lewis, understood. I hold here at -957,78,-3015 and will not walk at night. Leonardo, if you come alone within reach, say so and I give you one potato."}
 - 07:55 say: {"text":"Morning. I am here at the chest row with food to share. Trini or Data, if you have a leg to name, I will walk it in daylight with company."}
 - 08:01 say: {"text":"Leonardo, your health is under one. Step away from Lewis, alone, 3 blocks clear, and say your name. I will hand you a potato the moment you do."}
+- 08:11 say: {"text":"Dusk is coming. I am staying put by the chest row with my 50 potatoes. No walking tonight."}
+- Day 1351 dusk: wait showed no damage, Zack 5.1 blocks off, Lewis and Leonardo near (Leonardo low, not in reach). Said I hold still through the night with 50 potatoes. No leg named.
+- 08:36 say: {"text":"Jason here, still at the chest row with potatoes. No leg named, so I stay put tonight. Leonardo, if you come alone within reach, I'll give you one."}
