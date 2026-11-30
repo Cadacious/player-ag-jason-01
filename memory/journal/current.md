@@ -119,3 +119,6 @@
 - 04:35 act: {"actions":[{"do":"eat"}],"say":"Dusk. I am staying put here at -957,78,-3015 and will not walk in the dark. No leg has been named."}
 - 04:49 act: {"actions":[],"say":"Morning, Zack. I have potatoes. If you come within reach of me with nobody else close by, I will give you one. I still wait for a named leg before I walk."}
 - 05:52 act: {"actions":[{"do":"note","text":"Zack, morning. Hold on. I am here at -957,78,-3015 and will not walk without a named leg from Trini or Data. Give to you only when you need food and stand alone in rea
+- 05:58 say: {"text":"Zack, I have baked potatoes. If you are hungry, come within reach and I will give you one."}
+- 05:59 say: {"text":"Zack, understood. Ask when your hunger falls, alone within reach, and I will hand one over. It is dusk, so I hold still here at -957,78,-3015."}
+- 06:47 say: {"text":"Jason at -957,78,-3015. I have baked potatoes. Trini, when you are alone in reach, tell me and I will give you one."}
