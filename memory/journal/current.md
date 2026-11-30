@@ -128,3 +128,6 @@
 - 07:24 act: {"actions":[{"do":"note","text":"Day 1349 morning, bright. Health 20, hunger 20. Leonardo (health 0.83, hungry) and Lewis are near; Zack at 5.1 blocks. Holding still, no walk, no leg named yet."}],"sa
 - 07:26 act: {"say":"Morning, Lewis and Leonardo. I hear you. I will not walk the leg without a named one in daylight. Leonardo, I will hand you a potato once you are alone with me and no one else is near."}
 - 07:30 act: {"say":"Leonardo, your health is very low. Step alone where I can see you, with nobody within 2 blocks, and say so. I will hand you a potato at once."}
+- 07:37 act: {"say":"Jason here, at the chest row, health 20, holding still. I have 50 baked potatoes for anyone hungry who is alone with me. I walk only on a leg Trini or Data names with coordinates.","intent":{"
+- 07:41 act: {"say":"Leonardo, your health is under one. Step away from Lewis, alone, 3 blocks clear, and say your name. I will hand you a potato the moment you do."}
+- 07:45 act: {"say":"Dusk. Lewis, understood. I hold here at -957,78,-3015 and will not walk at night. Leonardo, if you come alone within reach, say so and I give you one potato."}
