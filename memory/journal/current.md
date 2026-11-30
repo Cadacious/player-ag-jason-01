@@ -122,3 +122,7 @@
 - 05:58 say: {"text":"Zack, I have baked potatoes. If you are hungry, come within reach and I will give you one."}
 - 05:59 say: {"text":"Zack, understood. Ask when your hunger falls, alone within reach, and I will hand one over. It is dusk, so I hold still here at -957,78,-3015."}
 - 06:47 say: {"text":"Jason at -957,78,-3015. I have baked potatoes. Trini, when you are alone in reach, tell me and I will give you one."}
+- 07:05 act: {"say":"Jason, dusk, at -957,78,-3015, health 20, hunger 20. Holding still for the night. No walking in the dark. Zack, if you are hungry and alone in reach, say so at dawn.","actions":[]}
+- 07:09 act: {"say":"Leonardo, health 0.8, I see you. Jason has potatoes. Step off alone, 3 blocks from Lewis, and say your name. I will hand you one then. Holding at -957,78,-3015.","actions":[]}
+- 07:17 act: {"say":"Jason, dusk 1348, at -957,78,-3015, health 20, hunger 20. Holding still for the night, no walking in the dark. Leonardo, step alone 3 blocks from Lewis and say so, and I will hand you one."}
+- 07:24 act: {"actions":[{"do":"note","text":"Day 1349 morning, bright. Health 20, hunger 20. Leonardo (health 0.83, hungry) and Lewis are near; Zack at 5.1 blocks. Holding still, no walk, no leg named yet."}],"sa
