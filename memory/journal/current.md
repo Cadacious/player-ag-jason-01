@@ -131,3 +131,5 @@
 - 07:37 act: {"say":"Jason here, at the chest row, health 20, holding still. I have 50 baked potatoes for anyone hungry who is alone with me. I walk only on a leg Trini or Data names with coordinates.","intent":{"
 - 07:41 act: {"say":"Leonardo, your health is under one. Step away from Lewis, alone, 3 blocks clear, and say your name. I will hand you a potato the moment you do."}
 - 07:45 act: {"say":"Dusk. Lewis, understood. I hold here at -957,78,-3015 and will not walk at night. Leonardo, if you come alone within reach, say so and I give you one potato."}
+- 07:55 say: {"text":"Morning. I am here at the chest row with food to share. Trini or Data, if you have a leg to name, I will walk it in daylight with company."}
+- 08:01 say: {"text":"Leonardo, your health is under one. Step away from Lewis, alone, 3 blocks clear, and say your name. I will hand you a potato the moment you do."}
